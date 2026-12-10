@@ -24,10 +24,10 @@ import (
 )
 
 // renovate: datasource=docker image=ghcr.io/misp/misp-docker/misp-core
-const mispInstanceCoreImageDefault = "ghcr.io/misp/misp-docker/misp-core:v2.5.53"
+const mispInstanceCoreImageDefault = "ghcr.io/misp/misp-docker/misp-core:v3.0.0"
 
 // renovate: datasource=docker image=ghcr.io/misp/misp-docker/misp-nginx
-const mispInstanceNginxImageDefault = "ghcr.io/misp/misp-docker/misp-nginx:v2.5.53"
+const mispInstanceNginxImageDefault = "ghcr.io/misp/misp-docker/misp-nginx:v3.0.0"
 
 // renovate: datasource=docker image=ghcr.io/misp/misp-docker/misp-modules
 const mispInstanceModulesImageDefault = "ghcr.io/misp/misp-docker/misp-modules:v3.1.6"
